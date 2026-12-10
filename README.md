@@ -20,7 +20,3 @@ Windows puede mostrar un aviso de SmartScreen la primera vez, porque el instalad
 - La caja que se abre: sinopsis, tráiler, música y disco.
 - Tiempo de juego, historial, «Donde lo dejaste» y estadísticas con racha.
 - Portadas, discos y fondos personalizables, con encuadre y mejora opcional con IA.
-
-## Licencia
-
-© 2026 Im-ZGhosty. Todos los derechos reservados. Puedes descargar y usar Nyrix gratis; no está permitido redistribuirlo ni modificarlo. Consulta [LICENSE](LICENSE).
