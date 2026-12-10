@@ -1,0 +1,8 @@
+{
+  "version": "0.1.0-beta.1",
+  "pub_date": "2026-12-10T16:57:52.018Z",
+  "notes": "Primera beta pública de Nyrix.\n\n- Biblioteca de Steam, Epic, GOG, Riot, Xbox y juegos añadidos a mano, en estante, portadas o lista.\n- Juegos comprados sin instalar, con «Instalar» desde Nyrix.\n- La caja que se abre: sinopsis, tráiler, música y disco.\n- Tiempo de juego, historial, «Donde lo dejaste» y estadísticas con racha.\n- Editor de cada juego: imágenes, encuadre, música, opciones y argumentos de inicio.\n- Mejora de imágenes con IA, opcional y desactivada por defecto.\n\nEs una beta: puede tener fallos. Si algo no va bien, avísame.",
+  "url": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.1/nyrix-setup-0.1.0-beta.1.exe",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkkySU94MnM0WW80S1ZkNWxDdWxlOW5HTGcvRU90QjlBdW50QzcrQ0lyNDZQYzV1STZQR0lzdkhmeTNMejFrY2RqMzJENXhtUld4eVd4dHhMQWpKVzZWKzBMOUQ2emdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTIwNjM4CWZpbGU6bnlyaXgtc2V0dXAtMC4xLjAtYmV0YS4xLmV4ZQpqTVdwSU0rMUI1Y2JZMzZNYlB4R0hyQmhjREl2dHZPeFQzcDVzN0NuNUtQRlBqOTNmZXpRQnIxNVZpN3V1RlpKcXk3M09qaml6V0tqWVhtQ2s3Q2FEdz09Cg==",
+  "size": 13567488
+}
