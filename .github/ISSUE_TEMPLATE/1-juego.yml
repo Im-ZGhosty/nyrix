@@ -1,0 +1,55 @@
+name: 🎮 Un juego no aparece, no abre o no cuenta el tiempo
+description: Algo falla con un juego concreto de tu biblioteca.
+title: "[Juego] "
+labels: ["juego"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por avisar. Con el nombre del juego y su tienda casi siempre se puede encontrar el fallo.
+  - type: input
+    id: juego
+    attributes:
+      label: ¿Qué juego?
+      placeholder: Grand Theft Auto V
+    validations:
+      required: true
+  - type: dropdown
+    id: tienda
+    attributes:
+      label: ¿De qué tienda?
+      options:
+        - Steam
+        - Epic Games
+        - GOG
+        - Xbox / Game Pass
+        - Riot Games
+        - Añadido a mano
+        - Otra
+    validations:
+      required: true
+  - type: checkboxes
+    id: que
+    attributes:
+      label: ¿Qué pasa?
+      options:
+        - label: No aparece en Nyrix
+        - label: Aparece, pero no se abre
+        - label: Se abre, pero Nyrix no cuenta el tiempo
+        - label: Su portada, nombre o datos están mal
+        - label: Otra cosa
+  - type: textarea
+    id: detalles
+    attributes:
+      label: Cuéntalo con tus palabras
+      description: Qué hiciste, qué esperabas y qué pasó. Si puedes, arrastra aquí una captura.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Nyrix
+      description: La ves en Ajustes › Actualizaciones.
+      placeholder: 0.1.0-beta.1
+    validations:
+      required: true

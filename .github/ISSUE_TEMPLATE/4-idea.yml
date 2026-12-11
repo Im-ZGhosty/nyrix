@@ -1,0 +1,17 @@
+name: 💡 Tengo una idea
+description: Algo que te gustaría que Nyrix hiciera.
+title: "[Idea] "
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: ¿Cuál es tu idea?
+      placeholder: Poder ordenar el estante por fecha de compra.
+    validations:
+      required: true
+  - type: textarea
+    id: para-que
+    attributes:
+      label: ¿Para qué te serviría?
+      description: Cuéntanos qué te gustaría poder hacer; a veces hay otra forma de conseguirlo.

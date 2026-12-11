@@ -1,0 +1,48 @@
+name: 🐞 Reportar otro error
+description: Algo de Nyrix no funciona como debería.
+title: "[Error] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por avisar. Si el problema es con un juego concreto o con la instalación, hay formularios propios para eso.
+  - type: textarea
+    id: que-paso
+    attributes:
+      label: ¿Qué pasó?
+      description: Cuenta qué viste y qué esperabas que pasara.
+      placeholder: Al abrir la caja de un juego, el tráiler no se reproduce.
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: ¿Qué estabas haciendo?
+      description: Los pasos para que vuelva a pasar, si los sabes.
+      placeholder: |
+        1. Abrí la caja de Batman
+        2. Pulsé el tráiler
+        3. Se quedó en negro
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Nyrix
+      description: La ves en Ajustes › Actualizaciones.
+      placeholder: 0.1.0-beta.1
+    validations:
+      required: true
+  - type: dropdown
+    id: animaciones
+    attributes:
+      label: Animaciones
+      description: Ajustes › Apariencia. Ayuda si el problema es de fluidez.
+      options:
+        - Según Windows
+        - Completas
+        - Ligeras
+  - type: textarea
+    id: captura
+    attributes:
+      label: Captura de pantalla
+      description: Si puedes, arrastra aquí una captura o un vídeo corto.

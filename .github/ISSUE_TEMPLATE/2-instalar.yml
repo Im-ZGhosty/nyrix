@@ -1,0 +1,36 @@
+name: 📦 Problema al instalar o actualizar
+description: El instalador no termina, Nyrix no se actualiza o no arranca tras actualizar.
+title: "[Instalar] "
+labels: ["instalar"]
+body:
+  - type: dropdown
+    id: cuando
+    attributes:
+      label: ¿Cuándo pasó?
+      options:
+        - Al instalar Nyrix por primera vez
+        - Al actualizar desde Nyrix
+        - Al abrir Nyrix después de actualizar
+    validations:
+      required: true
+  - type: textarea
+    id: que-paso
+    attributes:
+      label: ¿Qué pasó?
+      description: Si salió un mensaje de error, cópialo o arrastra aquí una captura.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Nyrix
+      placeholder: 0.1.0-beta.1
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options:
+        - Windows 11
+        - Windows 10
+    validations:
+      required: true
