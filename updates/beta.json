@@ -1,8 +1,38 @@
 {
-  "version": "0.1.0-beta.2",
-  "pub_date": "2026-12-12T08:50:21.435Z",
-  "notes": "Segunda beta de Nyrix.\n\n- Lomos a tu gusto: el logo del juego, un recorte de la portada o el nombre, con tamaño, posición y ángulo.\n- Asomar la portada: deja el ratón sobre un lomo y la caja gira para enseñarla. En Ajustes › Apariencia eliges el estilo y cuánto esperar, con una vista previa de cada opción.\n- Un juego comprado en varias tiendas sale en una sola caja, y eliges con cuál jugar.\n- Los juegos compartidos por tu familia de Steam llevan la marca «Familia».\n- Cada lomo es más alto o más bajo según lo que ocupa el juego.\n- Ajuste de animaciones: según Windows, completas o ligeras (mejor para PC modestos).\n- Nueva animación del logo.\n\nEs una beta: puede tener fallos. Si algo no va bien, avísame.",
-  "url": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.2/nyrix-setup-0.1.0-beta.2.exe",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkkySU94MnM0WW9pR1ZGTXk3SVljT292WDBNYll6aUJnbXFMWGZUK1YwUDFBTCtLRE0zODRjcGwwVm9TNDI1U290TWIzcVNHazZvRktseXdJK29TQjZITndWR1BNK0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY1NDExCWZpbGU6bnlyaXgtc2V0dXAtMC4xLjAtYmV0YS4yLmV4ZQo3UXBsdEpoWEFLUVQ1RlNJc2JwTGdydjhuZzVDOUtnRmlQVHJMNkhDaDl5VnZjSWVuRWg3VVN6NG5aaURtV2w2YjBMT2pYNmhMQVhWaDBEUjI1L05CUT09Cg==",
-  "size": 13625344
+  "version": "0.1.0-beta.3",
+  "pub_date": "2026-12-12T16:25:02.301Z",
+  "notes": "Clic derecho en toda la app, y tu biblioteca más a salvo.\n\n- [Nuevo] Clic derecho en un juego (lomo, portada, tarjeta, fila o ficha): jugar o instalar, abrir la caja, favoritos, editar, cambiar la portada o el lomo, abrir la carpeta, ver las partidas, copiar el nombre y ocultarlo.\n- [Nuevo] Clic derecho en el fondo de la biblioteca: añadir un juego, actualizar, cambiar de vista y ver los ocultos. En los campos de texto: cortar, copiar, pegar y seleccionar todo.\n- [Nuevo] «Poner de lomo»: con clic derecho en la caja que está de frente, todo el estante queda de lomo hasta que eliges otra.\n- [Nuevo] El lomo puede llevar una imagen y el logo del juego encima.\n- [Mejor] Tu biblioteca está más protegida: Nyrix guarda todos los cambios al abrirse y al cerrarse, y hace una copia de seguridad cada día (se quedan las 7 últimas).\n- [Arreglo] La caja que se asoma junto al borde del estante ya no se corta.\n- [Arreglo] La miniatura del editor muestra el encuadre que guardaste.\n- [Arreglo] Arrastrar una barra de ajuste ya no selecciona el texto de alrededor.\n\nEs una beta: puede tener fallos. Si algo no va bien, avísame.",
+  "url": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.3/nyrix-setup-0.1.0-beta.3.exe",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkkySU94MnM0WXRMRm5kNE85V25vb3dldStxQ1Vpdm5mTVV1alU0N3VoanZpemc1MGp0b2UxbVNIY2ZtRGM1a2hPWUxScEczYU1vMGt4ZkNoampZZkFsV0FzTm9ickFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkyNjkxCWZpbGU6bnlyaXgtc2V0dXAtMC4xLjAtYmV0YS4zLmV4ZQp5eW4yMW1yckJ5VWhUaDl0TkxFbjN1Yzk4N2RMQ0d0Uk1EdDI5RjVZeUtCcjRMYW03b29LcUt5NTczOWc4U0lUZ3U4cjg0ZnZ4T0YrOFJPRnZTODFCUT09Cg==",
+  "size": 14315520,
+  "highlights": [
+    {
+      "tag": "Nuevo",
+      "icon": "fa-computer-mouse",
+      "title": "Clic derecho en toda la app",
+      "text": "En un juego tienes jugar, abrir la caja, favoritos, editar, cambiar la portada o el lomo y ver sus partidas. En el fondo, añadir juegos y cambiar de vista. En los textos, cortar, copiar y pegar.",
+      "media": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.3/menu.webm"
+    },
+    {
+      "tag": "Nuevo",
+      "icon": "fa-grip-lines-vertical",
+      "title": "Poner de lomo",
+      "text": "Clic derecho en la caja que está de frente y todo el estante queda de lomo, hasta que eliges otra.",
+      "media": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.3/lomo.webm"
+    },
+    {
+      "tag": "Nuevo",
+      "icon": "fa-book",
+      "title": "Lomo con imagen y logo",
+      "text": "En «Editar lomo», con una imagen de fondo ahora puedes poner también el logo del juego encima.",
+      "media": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.3/lomo-logo.webm"
+    },
+    {
+      "tag": "Mejor",
+      "icon": "fa-shield-halved",
+      "title": "Tu biblioteca, más a salvo",
+      "text": "Nyrix guarda todos los cambios al abrirse y al cerrarse, y hace una copia de seguridad cada día. Se quedan las 7 últimas.",
+      "art": "backups"
+    }
+  ]
 }
