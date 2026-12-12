@@ -1,8 +1,8 @@
 {
-  "version": "0.1.0-beta.1",
-  "pub_date": "2026-12-10T16:57:52.018Z",
-  "notes": "Primera beta pública de Nyrix.\n\n- Biblioteca de Steam, Epic, GOG, Riot, Xbox y juegos añadidos a mano, en estante, portadas o lista.\n- Juegos comprados sin instalar, con «Instalar» desde Nyrix.\n- La caja que se abre: sinopsis, tráiler, música y disco.\n- Tiempo de juego, historial, «Donde lo dejaste» y estadísticas con racha.\n- Editor de cada juego: imágenes, encuadre, música, opciones y argumentos de inicio.\n- Mejora de imágenes con IA, opcional y desactivada por defecto.\n\nEs una beta: puede tener fallos. Si algo no va bien, avísame.",
-  "url": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.1/nyrix-setup-0.1.0-beta.1.exe",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkkySU94MnM0WW80S1ZkNWxDdWxlOW5HTGcvRU90QjlBdW50QzcrQ0lyNDZQYzV1STZQR0lzdkhmeTNMejFrY2RqMzJENXhtUld4eVd4dHhMQWpKVzZWKzBMOUQ2emdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTIwNjM4CWZpbGU6bnlyaXgtc2V0dXAtMC4xLjAtYmV0YS4xLmV4ZQpqTVdwSU0rMUI1Y2JZMzZNYlB4R0hyQmhjREl2dHZPeFQzcDVzN0NuNUtQRlBqOTNmZXpRQnIxNVZpN3V1RlpKcXk3M09qaml6V0tqWVhtQ2s3Q2FEdz09Cg==",
-  "size": 13567488
+  "version": "0.1.0-beta.2",
+  "pub_date": "2026-12-12T08:50:21.435Z",
+  "notes": "Segunda beta de Nyrix.\n\n- Lomos a tu gusto: el logo del juego, un recorte de la portada o el nombre, con tamaño, posición y ángulo.\n- Asomar la portada: deja el ratón sobre un lomo y la caja gira para enseñarla. En Ajustes › Apariencia eliges el estilo y cuánto esperar, con una vista previa de cada opción.\n- Un juego comprado en varias tiendas sale en una sola caja, y eliges con cuál jugar.\n- Los juegos compartidos por tu familia de Steam llevan la marca «Familia».\n- Cada lomo es más alto o más bajo según lo que ocupa el juego.\n- Ajuste de animaciones: según Windows, completas o ligeras (mejor para PC modestos).\n- Nueva animación del logo.\n\nEs una beta: puede tener fallos. Si algo no va bien, avísame.",
+  "url": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.2/nyrix-setup-0.1.0-beta.2.exe",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkkySU94MnM0WW9pR1ZGTXk3SVljT292WDBNYll6aUJnbXFMWGZUK1YwUDFBTCtLRE0zODRjcGwwVm9TNDI1U290TWIzcVNHazZvRktseXdJK29TQjZITndWR1BNK0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY1NDExCWZpbGU6bnlyaXgtc2V0dXAtMC4xLjAtYmV0YS4yLmV4ZQo3UXBsdEpoWEFLUVQ1RlNJc2JwTGdydjhuZzVDOUtnRmlQVHJMNkhDaDl5VnZjSWVuRWg3VVN6NG5aaURtV2w2YjBMT2pYNmhMQVhWaDBEUjI1L05CUT09Cg==",
+  "size": 13625344
 }
