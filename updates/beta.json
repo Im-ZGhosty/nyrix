@@ -1,38 +1,30 @@
 {
-  "version": "0.1.0-beta.3",
-  "pub_date": "2026-12-12T16:25:02.301Z",
-  "notes": "Clic derecho en toda la app, y tu biblioteca más a salvo.\n\n- [Nuevo] Clic derecho en un juego (lomo, portada, tarjeta, fila o ficha): jugar o instalar, abrir la caja, favoritos, editar, cambiar la portada o el lomo, abrir la carpeta, ver las partidas, copiar el nombre y ocultarlo.\n- [Nuevo] Clic derecho en el fondo de la biblioteca: añadir un juego, actualizar, cambiar de vista y ver los ocultos. En los campos de texto: cortar, copiar, pegar y seleccionar todo.\n- [Nuevo] «Poner de lomo»: con clic derecho en la caja que está de frente, todo el estante queda de lomo hasta que eliges otra.\n- [Nuevo] El lomo puede llevar una imagen y el logo del juego encima.\n- [Mejor] Tu biblioteca está más protegida: Nyrix guarda todos los cambios al abrirse y al cerrarse, y hace una copia de seguridad cada día (se quedan las 7 últimas).\n- [Arreglo] La caja que se asoma junto al borde del estante ya no se corta.\n- [Arreglo] La miniatura del editor muestra el encuadre que guardaste.\n- [Arreglo] Arrastrar una barra de ajuste ya no selecciona el texto de alrededor.\n\nEs una beta: puede tener fallos. Si algo no va bien, avísame.",
-  "url": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.3/nyrix-setup-0.1.0-beta.3.exe",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkkySU94MnM0WXRMRm5kNE85V25vb3dldStxQ1Vpdm5mTVV1alU0N3VoanZpemc1MGp0b2UxbVNIY2ZtRGM1a2hPWUxScEczYU1vMGt4ZkNoampZZkFsV0FzTm9ickFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkyNjkxCWZpbGU6bnlyaXgtc2V0dXAtMC4xLjAtYmV0YS4zLmV4ZQp5eW4yMW1yckJ5VWhUaDl0TkxFbjN1Yzk4N2RMQ0d0Uk1EdDI5RjVZeUtCcjRMYW03b29LcUt5NTczOWc4U0lUZ3U4cjg0ZnZ4T0YrOFJPRnZTODFCUT09Cg==",
-  "size": 14315520,
+  "version": "0.1.0-beta.4",
+  "pub_date": "2026-12-13T01:49:31.350Z",
+  "notes": "Discord y el overlay, a tu gusto.\n\n- [Nuevo] Estado de Discord a tu gusto: el juego va delante (su nombre, su portada y en la lista de miembros), con dos líneas tuyas y Nyrix en la esquina. En Ajustes › Discord.\n- [Nuevo] Para cada juego eliges el estado de Nyrix, el del propio juego o privado.\n- [Nuevo] Overlay a tu gusto: tarjeta o barra, esquina, tamaño, opacidad, qué enseña y tu propio atajo. En Ajustes › Overlay.\n- [Mejor] Discord enseña tu portada de SteamGridDB o la oficial de la tienda, y sale aunque abras Discord después de Nyrix.\n- [Arreglo] La música de la caja baja al darle a Jugar y ya no suena mientras juegas.\n\nEs una beta: puede tener fallos. Si algo no va bien, avísame.",
+  "url": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.4/nyrix-setup-0.1.0-beta.4.exe",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkkySU94MnM0WXA4eENPUFh1SDV4eEJ5Nm9kdktMd2JEdURPSWQySnM0aFhFSHh6a3JCd1lxRm0wTDNlcndOcW9ISy9LUHlEbmIwMTdncjI1NXNlR1J3UHJmb3FBRkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTI2NTcxCWZpbGU6bnlyaXgtc2V0dXAtMC4xLjAtYmV0YS40LmV4ZQp6K0JyNklOOXpwbWJRdnU2N3VrVnBtcU1vSE1zTjR2N3hsMHFMYWJFL0xVVFFaaHJYdWNSN2kxWWJEMmdhYjZxWEM4Ti9wWSs1dG5UOHphK0M1NWRDQT09Cg==",
+  "size": 14065664,
   "highlights": [
     {
       "tag": "Nuevo",
-      "icon": "fa-computer-mouse",
-      "title": "Clic derecho en toda la app",
-      "text": "En un juego tienes jugar, abrir la caja, favoritos, editar, cambiar la portada o el lomo y ver sus partidas. En el fondo, añadir juegos y cambiar de vista. En los textos, cortar, copiar y pegar.",
-      "media": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.3/menu.webm"
+      "icon": "fa-headset",
+      "title": "Tu estado de Discord, a tu gusto",
+      "text": "El juego va delante: su nombre, su portada (la tuya de SteamGridDB o la oficial) y en la lista de miembros. Debajo, dos líneas tuyas con {horas}, {partidas}… y Nyrix en la esquina. Y sale aunque abras Discord después.",
+      "media": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.4/discord.webm"
     },
     {
       "tag": "Nuevo",
-      "icon": "fa-grip-lines-vertical",
-      "title": "Poner de lomo",
-      "text": "Clic derecho en la caja que está de frente y todo el estante queda de lomo, hasta que eliges otra.",
-      "media": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.3/lomo.webm"
+      "icon": "fa-user-secret",
+      "title": "Cada juego, su estado",
+      "text": "Para los juegos que ya ponen su propio estado, como Fortnite o VALORANT, elige «El del juego» y no sales dos veces. O «Privado», para que no se vea a qué juegas."
     },
     {
       "tag": "Nuevo",
-      "icon": "fa-book",
-      "title": "Lomo con imagen y logo",
-      "text": "En «Editar lomo», con una imagen de fondo ahora puedes poner también el logo del juego encima.",
-      "media": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.3/lomo-logo.webm"
-    },
-    {
-      "tag": "Mejor",
-      "icon": "fa-shield-halved",
-      "title": "Tu biblioteca, más a salvo",
-      "text": "Nyrix guarda todos los cambios al abrirse y al cerrarse, y hace una copia de seguridad cada día. Se quedan las 7 últimas.",
-      "art": "backups"
+      "icon": "fa-layer-group",
+      "title": "Overlay a tu gusto",
+      "text": "Tarjeta o barra, en la esquina que quieras y con tu propio atajo. Enseña la partida, lo que llevas hoy, la hora y dónde lo dejaste, sin quitarle el ratón al juego.",
+      "media": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.4/overlay.webm"
     }
   ]
 }
