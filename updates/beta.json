@@ -1,24 +1,24 @@
 {
-  "version": "0.1.0-beta.8",
-  "pub_date": "2026-12-30T21:05:10.483Z",
-  "notes": "Pon Nyrix a tu gusto.\n\n- [Nuevo] Cuatro temas: Acero, Violeta, Carmesí y Bosque. Se prueban al pasar el ratón, en Ajustes › Apariencia.\n- [Nuevo] Elige la letra de los títulos: clásica, ancha o limpia.\n- [Nuevo] Abre Nyrix con Windows, con ventana o sin ella, y elige si al cerrarlo sigue en la bandeja o sale del todo.\n- [Nuevo] Un atajo para llamar a Nyrix desde cualquier sitio.\n- [Mejor] Ajustes tiene un índice para ir directo a cada sección.\n- [Arreglo] Si al instalar marcaste «Iniciar con Windows», Nyrix ya se queda en la bandeja en vez de abrir la ventana.\n- [Arreglo] En los discos sin imagen, los nombres largos ya no tapan el centro.\n\nEs una beta: puede tener fallos. Si algo no va bien, avísame.",
-  "url": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.8/nyrix-setup-0.1.0-beta.8.exe",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkkySU94MnM0WXNtU1VMd2ZOQXFydDF1eTZjRm44VkVyZ2tyQ2dUTW1KQVZWMEExN21adTR5aFQ5TzVqQXBGTyswS2JKTlNUUlArVURURmI5QTFNdDVROXRERDBvVmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjY0NzEwCWZpbGU6bnlyaXgtc2V0dXAtMC4xLjAtYmV0YS44LmV4ZQpvVWhNWXNxUXdJcW5BbUFydms5bCtrUGxwR2YxQnE4d2NUNkZhaTNKQWRXNHQ4cnZUTCt2a0ppWUVHdS85YlMybnE4T01WQlNzM2JNbzRtZHhxK2VEdz09Cg==",
-  "size": 14601728,
+  "version": "0.1.0-beta.9",
+  "pub_date": "2026-12-30T22:22:38.795Z",
+  "notes": "Tus ajustes de cada juego, guardados.\n\n- [Nuevo] Ajustes del juego, en el editor de cada uno. En Batman: Arkham City y otros Batman con el mismo lanzador cambias idioma, sensibilidad, suavizado del ratón y límite de FPS sin tocar archivos.\n- [Nuevo] En cualquier otro juego puedes guardar una copia de sus archivos de ajustes y recuperarla con un clic.\n- [Nuevo] Si algo cambia tus ajustes, Nyrix te enseña qué ha cambiado al cerrar el juego y te pregunta. También puede recuperarlos siempre solo.\n- [Nuevo] En los juegos de Steam ves el idioma que tienen puesto y llegas a cambiarlo con un botón.\n- [Mejor] Nyrix te avisa si un juego se está abriendo con un lanzador que borra tus ajustes.\n\nEs una beta: puede tener fallos. Si algo no va bien, avísame.",
+  "url": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.9/nyrix-setup-0.1.0-beta.9.exe",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkkySU94MnM0WXMwd3A4dzJXbU41RW1uN3BNVWh2QVJET3B6NVBRVkxyeWF6NXl5bG5PWFd4eGkzS2N1ejYvU0NJeGpZMUR0RHVLcnVGb1lkaHErNjBSUk5VM1NKWndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjY5MzU4CWZpbGU6bnlyaXgtc2V0dXAtMC4xLjAtYmV0YS45LmV4ZQpNUW52T0Q3eUlRMkdFeU5DcENjSzF4VTdyaEU3WitMNUVTdWJFeVJwa0dqS1FOWEN5bmM3R2NQc3dvaXRJbkhSNG5KSkRVVGsrVnJhM0gzVWkxY2tCQT09Cg==",
+  "size": 14619136,
   "highlights": [
     {
       "tag": "Nuevo",
-      "icon": "fa-palette",
-      "title": "Cuatro temas y tres letras",
-      "text": "Acero, Violeta, Carmesí y Bosque cambian toda la app, también las cajas y el overlay. Y los títulos de tus juegos pueden ir en letra clásica, ancha o limpia.",
-      "media": "https://raw.githubusercontent.com/Im-ZGhosty/nyrix/main/updates/media/0.1.0-beta.8/temas.webm"
+      "icon": "fa-sliders",
+      "title": "Ajustes del juego",
+      "text": "Idioma, sensibilidad, suavizado del ratón y límite de FPS, sin abrir archivos. Empieza por Batman: Arkham City y los Batman con su mismo lanzador.",
+      "media": "https://raw.githubusercontent.com/Im-ZGhosty/nyrix/main/updates/media/0.1.0-beta.9/ajustes-juego.webm"
     },
     {
       "tag": "Nuevo",
-      "icon": "fa-sliders",
-      "title": "Nyrix a tu manera",
-      "text": "Que se abra con Windows, que se quede en la bandeja al cerrarlo o que salga del todo, y un atajo para llamarlo desde cualquier sitio. Todo en Ajustes, que ahora tiene índice.",
-      "media": "https://raw.githubusercontent.com/Im-ZGhosty/nyrix/main/updates/media/0.1.0-beta.8/ajustes.webm"
+      "icon": "fa-shield-halved",
+      "title": "Que nadie te los cambie",
+      "text": "Nyrix guarda una copia de los ajustes de cualquier juego. Si al cerrarlo han cambiado, te enseña qué es distinto y los recuperas con un clic.",
+      "media": "https://raw.githubusercontent.com/Im-ZGhosty/nyrix/main/updates/media/0.1.0-beta.9/ajustes-aviso.webm"
     }
   ]
 }
