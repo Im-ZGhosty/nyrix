@@ -41,7 +41,7 @@ Nació de una idea simple: **tu biblioteca merece verse como una colección**, n
 - **Gestor de mods:** encuentra los que pusiste a mano, los enciende o apaga con un clic e instala nuevos arrastrando un `.zip` o un `.7z`. Para juegos de Unreal y los que tienen su propia carpeta de mods.
 - **Tu estado de Discord:** el juego con su portada y dos líneas escritas por ti, y para cada juego eliges si se ve, si va en privado o si manda el suyo.
 - **Overlay:** tu partida, lo que llevas hoy, la hora y tus notas sobre el juego, en tarjeta o en barra y con tu propio atajo.
-- **A tu gusto:** cambia la portada, el disco y el fondo (desde SteamGridDB o con tus imágenes), encuádralos con el ratón, ponle su música y elige cómo se abre cada juego.
+- **A tu gusto:** cambia la portada, el disco y el fondo (desde SteamGridDB o con tus imágenes), encuádralos con el ratón, ponle su música y elige cómo se abre cada juego. Y toda la app en el tema que más te guste.
 - **Juegos en dos tiendas, una sola caja:** eliges la copia principal y el botón Jugar te deja abrir cualquiera.
 - **Imágenes nítidas:** te avisa si una imagen se verá borrosa y, si lo activas, la mejora con IA en tu propio PC.
 - **Ligero:** abre al instante, no hace nada en segundo plano mientras juegas y puedes elegir animaciones más ligeras para PC modestos.
@@ -125,9 +125,9 @@ Cada actualización va firmada, y Nyrix comprueba la firma antes de instalarla.
 - [x] Overlay sobre el juego con tu tiempo y tus notas
 - [x] Gestor de mods
 - [x] Emuladores: PCSX2, RPCS3 y Eden
+- [x] Cuatro temas, letra de los títulos e inicio con Windows
 - [ ] Más emuladores: Dolphin, DuckStation, PPSSPP, Cemu, RetroArch
 - [ ] Mods desde Nexus Mods
-- [ ] Temas de color y más ajustes
 - [ ] Más tiendas: EA App, Ubisoft Connect, Battle.net, Amazon
 - [ ] Versión 1.0
 
