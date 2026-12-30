@@ -126,6 +126,7 @@ Cada actualización va firmada, y Nyrix comprueba la firma antes de instalarla.
 - [x] Gestor de mods
 - [x] Emuladores: PCSX2, RPCS3 y Eden
 - [x] Cuatro temas, letra de los títulos e inicio con Windows
+- [x] Ajustes de cada juego: idioma, ratón y FPS en Batman: Arkham City, y copia de los de cualquier otro
 - [ ] Más emuladores: Dolphin, DuckStation, PPSSPP, Cemu, RetroArch
 - [ ] Mods desde Nexus Mods
 - [ ] Más tiendas: EA App, Ubisoft Connect, Battle.net, Amazon
