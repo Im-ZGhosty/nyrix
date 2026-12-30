@@ -23,7 +23,7 @@
 
 ## ¿Qué es Nyrix?
 
-Nyrix es un launcher de juegos para Windows que junta en un solo sitio todo lo que tienes en **Steam, Epic, GOG, Xbox, Riot** y los juegos que añadas a mano.
+Nyrix es un launcher de juegos para Windows que junta en un solo sitio todo lo que tienes en **Steam, Epic, GOG, Xbox, Riot**, los juegos de tus emuladores y los que añadas a mano.
 
 En vez de una lista más, tus juegos están en **un estante de cajas**. Eliges una, la sacas y se abre como una de verdad: dentro está el manual con la sinopsis y el tráiler, y en la bandeja el disco, que gira mientras suena su música.
 
@@ -33,10 +33,14 @@ Nació de una idea simple: **tu biblioteca merece verse como una colección**, n
 
 - **Toda tu biblioteca junta:** Steam, Epic, GOG, Xbox / Game Pass, Riot y cualquier `.exe` que arrastres a la ventana.
 - **También lo que no tienes instalado:** tus juegos comprados aparecen con su plástico de caja nueva, y «Instalar» abre el instalador de su tienda. Cuando termina, la caja se desprecinta sola.
+- **Tus consolas en el mismo estante:** arrastra tu emulador (PCSX2, RPCS3 o Eden) y Nyrix trae sus juegos, cada uno con su caja y sus horas. Al darle a Jugar se abre directo en el juego.
 - **La caja que se abre:** sinopsis, desarrollador, géneros, tráiler, la música del juego y tu nota de dónde lo dejaste.
 - **Tu tiempo de juego de verdad:** Nyrix cuenta cada partida, guarda el historial y trae las horas que ya tenías en Steam y Epic.
 - **Estadísticas:** cuánto jugaste esta semana, este mes o este año, tu racha de días seguidos y lo que más juegas.
 - **«¿Dónde lo dejaste?»:** al terminar una partida puedes apuntar en qué ibas, y lo verás la próxima vez.
+- **Gestor de mods:** encuentra los que pusiste a mano, los enciende o apaga con un clic e instala nuevos arrastrando un `.zip` o un `.7z`. Para juegos de Unreal y los que tienen su propia carpeta de mods.
+- **Tu estado de Discord:** el juego con su portada y dos líneas escritas por ti, y para cada juego eliges si se ve, si va en privado o si manda el suyo.
+- **Overlay:** tu partida, lo que llevas hoy, la hora y tus notas sobre el juego, en tarjeta o en barra y con tu propio atajo.
 - **A tu gusto:** cambia la portada, el disco y el fondo (desde SteamGridDB o con tus imágenes), encuádralos con el ratón, ponle su música y elige cómo se abre cada juego.
 - **Juegos en dos tiendas, una sola caja:** eliges la copia principal y el botón Jugar te deja abrir cualquiera.
 - **Imágenes nítidas:** te avisa si una imagen se verá borrosa y, si lo activas, la mejora con IA en tu propio PC.
@@ -117,17 +121,21 @@ Cada actualización va firmada, y Nyrix comprueba la firma antes de instalarla.
 - [x] Tiempo de juego, historial, notas y estadísticas con racha
 - [x] Portadas, discos y fondos personalizables, con encuadre y mejora con IA opcional
 - [x] Actualizaciones automáticas firmadas, con canal de betas
-- [ ] Estado de Discord con tus plantillas
-- [ ] Overlay sobre el juego con tu tiempo y tus notas
+- [x] Estado de Discord con tus plantillas
+- [x] Overlay sobre el juego con tu tiempo y tus notas
+- [x] Gestor de mods
+- [x] Emuladores: PCSX2, RPCS3 y Eden
+- [ ] Más emuladores: Dolphin, DuckStation, PPSSPP, Cemu, RetroArch
+- [ ] Mods desde Nexus Mods
 - [ ] Temas de color y más ajustes
 - [ ] Más tiendas: EA App, Ubisoft Connect, Battle.net, Amazon
-- [ ] Emuladores: tus juegos de consola en el mismo estante
 - [ ] Versión 1.0
 
 ## Qué necesitas
 
 - Windows 10 u 11 de 64 bits.
-- Nada más. Tus tiendas siguen funcionando como siempre: Nyrix solo las lee y las abre.
+- Nada más. Tus tiendas y tus emuladores siguen funcionando como siempre: Nyrix solo los lee y los abre.
+- Nyrix no trae emuladores ni descarga juegos, BIOS o claves.
 
 ## ¿Algo no funciona o tienes una idea?
 
@@ -138,7 +146,7 @@ Cuéntalo en **[la sección de reportes](https://github.com/Im-ZGhosty/nyrix/iss
 - **Todo se queda en tu PC:** tu biblioteca, tus horas, tus notas y tus imágenes. No hay cuentas y no se recoge ningún dato.
 - **Nyrix se conecta a internet solo para:**
   - bajar portadas, sinopsis y tráilers de las tiendas (Steam, Epic, Microsoft Store) y, si pones tu clave, de SteamGridDB;
-  - ver si hay una versión nueva en este repositorio;
+  - ver si hay una versión nueva en este repositorio y descargar sus novedades;
   - descargar el motor de IA, solo si activas la mejora de imágenes.
 - Tus claves (como la de SteamGridDB) se guardan solo en tu PC y nunca se envían a otro sitio que el suyo.
 
@@ -151,7 +159,7 @@ Hecho con [Tauri](https://github.com/tauri-apps/tauri) (MIT o Apache 2.0), Rust 
 
 Iconos de [Font Awesome Free](https://fontawesome.com/license/free) (CC BY 4.0) y [Simple Icons](https://simpleicons.org) (CC0). Tipografías [Unbounded](https://github.com/googlefonts/unbounded), [IBM Plex Sans](https://github.com/IBM/plex) y [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono) (SIL Open Font License). La mejora de imágenes usa [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) (BSD-3), que se descarga solo si la activas. Las imágenes alternativas vienen de [SteamGridDB](https://www.steamgriddb.com).
 
-Steam, Epic Games, GOG, Xbox, Microsoft Store, Riot Games y los juegos que aparecen son marcas de sus respectivos dueños. Nyrix no tiene relación con ellos.
+Steam, Epic Games, GOG, Xbox, Microsoft Store, Riot Games, Discord, PlayStation, Nintendo Switch, los emuladores y los juegos que aparecen son marcas de sus respectivos dueños. Nyrix no tiene relación con ellos.
 
 </details>
 
