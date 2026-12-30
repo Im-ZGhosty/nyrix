@@ -1,30 +1,24 @@
 {
-  "version": "0.1.0-beta.4",
-  "pub_date": "2026-12-13T01:49:31.350Z",
-  "notes": "Discord y el overlay, a tu gusto.\n\n- [Nuevo] Estado de Discord a tu gusto: el juego va delante (su nombre, su portada y en la lista de miembros), con dos líneas tuyas y Nyrix en la esquina. En Ajustes › Discord.\n- [Nuevo] Para cada juego eliges el estado de Nyrix, el del propio juego o privado.\n- [Nuevo] Overlay a tu gusto: tarjeta o barra, esquina, tamaño, opacidad, qué enseña y tu propio atajo. En Ajustes › Overlay.\n- [Mejor] Discord enseña tu portada de SteamGridDB o la oficial de la tienda, y sale aunque abras Discord después de Nyrix.\n- [Arreglo] La música de la caja baja al darle a Jugar y ya no suena mientras juegas.\n\nEs una beta: puede tener fallos. Si algo no va bien, avísame.",
-  "url": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.4/nyrix-setup-0.1.0-beta.4.exe",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkkySU94MnM0WXA4eENPUFh1SDV4eEJ5Nm9kdktMd2JEdURPSWQySnM0aFhFSHh6a3JCd1lxRm0wTDNlcndOcW9ISy9LUHlEbmIwMTdncjI1NXNlR1J3UHJmb3FBRkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTI2NTcxCWZpbGU6bnlyaXgtc2V0dXAtMC4xLjAtYmV0YS40LmV4ZQp6K0JyNklOOXpwbWJRdnU2N3VrVnBtcU1vSE1zTjR2N3hsMHFMYWJFL0xVVFFaaHJYdWNSN2kxWWJEMmdhYjZxWEM4Ti9wWSs1dG5UOHphK0M1NWRDQT09Cg==",
-  "size": 14065664,
+  "version": "0.1.0-beta.5",
+  "pub_date": "2026-12-30T02:09:20.460Z",
+  "notes": "Llega el gestor de mods.\n\n- [Nuevo] Gestor de mods: encuentra los que pusiste a mano, los ordena por cargador y los enciende, apaga o borra. En la ficha del juego o con clic derecho › Mods. Por ahora, para juegos de Unreal y los que tienen su propia carpeta de mods.\n- [Nuevo] Añade mods arrastrando un .zip, un .7z o una carpeta: Nyrix los coloca donde toca.\n- [Arreglo] Las listas desplegables largas ya dejan hacer scroll y no se salen de la ventana.\n- [Arreglo] Discord se reconecta solo si se cae la conexión, y te avisa si no acepta tu Application ID.\n- [Arreglo] La portada de los juegos nuevos de Steam ya se ve en Discord y en la biblioteca.\n- [Arreglo] En la estantería, el lomo levantado baja suave al cambiar de caja.\n\nEs una beta: puede tener fallos. Si algo no va bien, avísame.",
+  "url": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.5/nyrix-setup-0.1.0-beta.5.exe",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkkySU94MnM0WXZuRkNuRVJBdFRSVC9Oa3ZCeXUrSXZ6ejNWZE83UGh3YlQrd2NVejB5eFRRUlp0WnI4RVhCNkgrazRvMU5Db2RiS0RnemZpczNyRXNSdHNBNzZPRHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk2NTYwCWZpbGU6bnlyaXgtc2V0dXAtMC4xLjAtYmV0YS41LmV4ZQo2TGVDREFGQytlT3YrY1ZLS3B3NjlUTS95Z1RBK3MreXp5U1BBWlIwdkZoTEg4VGtoWnFCU0dZMHVJYzNyZTV4c2pPMTdLbFl5ZGp1M0Z6YWlHUThEUT09Cg==",
+  "size": 14511616,
   "highlights": [
     {
       "tag": "Nuevo",
-      "icon": "fa-headset",
-      "title": "Tu estado de Discord, a tu gusto",
-      "text": "El juego va delante: su nombre, su portada (la tuya de SteamGridDB o la oficial) y en la lista de miembros. Debajo, dos líneas tuyas con {horas}, {partidas}… y Nyrix en la esquina. Y sale aunque abras Discord después.",
-      "media": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.4/discord.webm"
+      "icon": "fa-puzzle-piece",
+      "title": "Gestor de mods",
+      "text": "Nyrix encuentra los mods que pusiste a mano, los ordena por cargador y los enciende o apaga con un clic. Apagar uno lo saca del juego sin perderlo, y borrarlo lo manda a la Papelera.",
+      "media": "https://raw.githubusercontent.com/Im-ZGhosty/nyrix/main/updates/media/0.1.0-beta.5/mods.webm"
     },
     {
       "tag": "Nuevo",
-      "icon": "fa-user-secret",
-      "title": "Cada juego, su estado",
-      "text": "Para los juegos que ya ponen su propio estado, como Fortnite o VALORANT, elige «El del juego» y no sales dos veces. O «Privado», para que no se vea a qué juegas."
-    },
-    {
-      "tag": "Nuevo",
-      "icon": "fa-layer-group",
-      "title": "Overlay a tu gusto",
-      "text": "Tarjeta o barra, en la esquina que quieras y con tu propio atajo. Enseña la partida, lo que llevas hoy, la hora y dónde lo dejaste, sin quitarle el ratón al juego.",
-      "media": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.4/overlay.webm"
+      "icon": "fa-file-zipper",
+      "title": "Arrastra un mod y listo",
+      "text": "Suelta un .zip, un .7z o una carpeta y Nyrix lo coloca donde toca. Si no lo tiene claro, te pregunta. Y con el juego abierto no deja cambiar nada.",
+      "media": "https://raw.githubusercontent.com/Im-ZGhosty/nyrix/main/updates/media/0.1.0-beta.5/mods-instalar.webm"
     }
   ]
 }
