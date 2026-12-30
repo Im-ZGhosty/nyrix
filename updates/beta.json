@@ -1,9 +1,24 @@
 {
-  "version": "0.1.0-beta.6",
-  "pub_date": "2026-12-30T03:12:02.399Z",
-  "notes": "Vuelven tus juegos de Steam sin instalar.\n\n- [Arreglo] Steam cambió sus archivos y Nyrix dejó de ver los juegos que tienes sin instalar, sus géneros y la opción de lanzamiento que elegiste en cada uno. Ya los vuelve a leer.\n\nEs una beta: puede tener fallos. Si algo no va bien, avísame.",
-  "url": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.6/nyrix-setup-0.1.0-beta.6.exe",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkkySU94MnM0WWdtOHFjODQ0Q3Jic1F6NjViMTQ3Q2VUSWM2cHB5bXRVUHpCSGJPT0Z5VjV4aUt1bUhJTGdLL1hKM1l3WFlvUkZ4ZG52Z3VMRlh4YVhWMUIyOUFtRXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjAwMzIwCWZpbGU6bnlyaXgtc2V0dXAtMC4xLjAtYmV0YS42LmV4ZQpxN3VQWTlrUVBEVnJMTVBVWVRqbjIzV2hwSjY4aWhWMnZGOGpkTVlEdUF3bXVEUHZYQURTb1JhMkRvOTBXajdWN1d3VVc5T25qcWx0dXVlUGU4ZmpEZz09Cg==",
-  "size": 14105600,
-  "highlights": []
+  "version": "0.1.0-beta.7",
+  "pub_date": "2026-12-30T04:44:25.469Z",
+  "notes": "Tus consolas también tienen su sitio en el estante.\n\n- [Nuevo] Emuladores: arrastra PCSX2, RPCS3 o Eden y Nyrix trae sus juegos, cada uno con su caja y sus horas. Al darle a Jugar se abre directo en el juego.\n- [Nuevo] La sección «Consolas», con un filtro por consola y su nombre en cada caja.\n- [Arreglo] El estado de Discord ya funciona sin configurar nada, y si algo falla te dice el motivo.\n\nEs una beta: puede tener fallos. Si algo no va bien, avísame.",
+  "url": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.7/nyrix-setup-0.1.0-beta.7.exe",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkkySU94MnM0WWhLdWVVbW01dHBEOEZYVEloaUV5Y1U0dVVvOXd6ZFo5aEp3ejlHMWtJRXcyYy9uVjlseGRQeEJVQXd1MmtjUXNFMmQxL3hjZWxtTFJIQkl6amcwbGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA1ODY0CWZpbGU6bnlyaXgtc2V0dXAtMC4xLjAtYmV0YS43LmV4ZQpoYjJEMGFTS3MrN2FVQ1FlZEdPbG91b2xVdi95SEM4c0t6aCs3dHlTSExvb3pKb0JlMFpmQzNpUXduY1BwWGtrajBxRFFrSG1QbjRFdDlLVktkZUdCZz09Cg==",
+  "size": 14694912,
+  "highlights": [
+    {
+      "tag": "Nuevo",
+      "icon": "fa-gamepad",
+      "title": "Tus emuladores, en el estante",
+      "text": "Arrastra PCSX2, RPCS3 o Eden y Nyrix lee la lista que ya tienen: cada juego con su caja y sus horas. Al darle a Jugar se abre directo, a pantalla completa. Si moviste la carpeta de tus juegos, también la encuentra.",
+      "media": "https://raw.githubusercontent.com/Im-ZGhosty/nyrix/main/updates/media/0.1.0-beta.7/emuladores.webm"
+    },
+    {
+      "tag": "Nuevo",
+      "icon": "fa-layer-group",
+      "title": "Una sección para tus consolas",
+      "text": "Todas juntas o filtradas por consola, con su nombre en el lomo y en la portada. En Ajustes › Emuladores eliges qué emuladores usar y cómo se abren.",
+      "media": "https://raw.githubusercontent.com/Im-ZGhosty/nyrix/main/updates/media/0.1.0-beta.7/consolas.webm"
+    }
+  ]
 }
