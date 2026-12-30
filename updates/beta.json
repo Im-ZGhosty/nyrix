@@ -1,24 +1,9 @@
 {
-  "version": "0.1.0-beta.5",
-  "pub_date": "2026-12-30T02:09:20.460Z",
-  "notes": "Llega el gestor de mods.\n\n- [Nuevo] Gestor de mods: encuentra los que pusiste a mano, los ordena por cargador y los enciende, apaga o borra. En la ficha del juego o con clic derecho › Mods. Por ahora, para juegos de Unreal y los que tienen su propia carpeta de mods.\n- [Nuevo] Añade mods arrastrando un .zip, un .7z o una carpeta: Nyrix los coloca donde toca.\n- [Arreglo] Las listas desplegables largas ya dejan hacer scroll y no se salen de la ventana.\n- [Arreglo] Discord se reconecta solo si se cae la conexión, y te avisa si no acepta tu Application ID.\n- [Arreglo] La portada de los juegos nuevos de Steam ya se ve en Discord y en la biblioteca.\n- [Arreglo] En la estantería, el lomo levantado baja suave al cambiar de caja.\n\nEs una beta: puede tener fallos. Si algo no va bien, avísame.",
-  "url": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.5/nyrix-setup-0.1.0-beta.5.exe",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkkySU94MnM0WXZuRkNuRVJBdFRSVC9Oa3ZCeXUrSXZ6ejNWZE83UGh3YlQrd2NVejB5eFRRUlp0WnI4RVhCNkgrazRvMU5Db2RiS0RnemZpczNyRXNSdHNBNzZPRHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk2NTYwCWZpbGU6bnlyaXgtc2V0dXAtMC4xLjAtYmV0YS41LmV4ZQo2TGVDREFGQytlT3YrY1ZLS3B3NjlUTS95Z1RBK3MreXp5U1BBWlIwdkZoTEg4VGtoWnFCU0dZMHVJYzNyZTV4c2pPMTdLbFl5ZGp1M0Z6YWlHUThEUT09Cg==",
-  "size": 14511616,
-  "highlights": [
-    {
-      "tag": "Nuevo",
-      "icon": "fa-puzzle-piece",
-      "title": "Gestor de mods",
-      "text": "Nyrix encuentra los mods que pusiste a mano, los ordena por cargador y los enciende o apaga con un clic. Apagar uno lo saca del juego sin perderlo, y borrarlo lo manda a la Papelera.",
-      "media": "https://raw.githubusercontent.com/Im-ZGhosty/nyrix/main/updates/media/0.1.0-beta.5/mods.webm"
-    },
-    {
-      "tag": "Nuevo",
-      "icon": "fa-file-zipper",
-      "title": "Arrastra un mod y listo",
-      "text": "Suelta un .zip, un .7z o una carpeta y Nyrix lo coloca donde toca. Si no lo tiene claro, te pregunta. Y con el juego abierto no deja cambiar nada.",
-      "media": "https://raw.githubusercontent.com/Im-ZGhosty/nyrix/main/updates/media/0.1.0-beta.5/mods-instalar.webm"
-    }
-  ]
+  "version": "0.1.0-beta.6",
+  "pub_date": "2026-12-30T03:12:02.399Z",
+  "notes": "Vuelven tus juegos de Steam sin instalar.\n\n- [Arreglo] Steam cambió sus archivos y Nyrix dejó de ver los juegos que tienes sin instalar, sus géneros y la opción de lanzamiento que elegiste en cada uno. Ya los vuelve a leer.\n\nEs una beta: puede tener fallos. Si algo no va bien, avísame.",
+  "url": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.6/nyrix-setup-0.1.0-beta.6.exe",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkkySU94MnM0WWdtOHFjODQ0Q3Jic1F6NjViMTQ3Q2VUSWM2cHB5bXRVUHpCSGJPT0Z5VjV4aUt1bUhJTGdLL1hKM1l3WFlvUkZ4ZG52Z3VMRlh4YVhWMUIyOUFtRXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjAwMzIwCWZpbGU6bnlyaXgtc2V0dXAtMC4xLjAtYmV0YS42LmV4ZQpxN3VQWTlrUVBEVnJMTVBVWVRqbjIzV2hwSjY4aWhWMnZGOGpkTVlEdUF3bXVEUHZYQURTb1JhMkRvOTBXajdWN1d3VVc5T25qcWx0dXVlUGU4ZmpEZz09Cg==",
+  "size": 14105600,
+  "highlights": []
 }
