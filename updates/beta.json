@@ -1,24 +1,24 @@
 {
-  "version": "0.1.0-beta.7",
-  "pub_date": "2026-12-30T04:44:25.469Z",
-  "notes": "Tus consolas también tienen su sitio en el estante.\n\n- [Nuevo] Emuladores: arrastra PCSX2, RPCS3 o Eden y Nyrix trae sus juegos, cada uno con su caja y sus horas. Al darle a Jugar se abre directo en el juego.\n- [Nuevo] La sección «Consolas», con un filtro por consola y su nombre en cada caja.\n- [Arreglo] El estado de Discord ya funciona sin configurar nada, y si algo falla te dice el motivo.\n\nEs una beta: puede tener fallos. Si algo no va bien, avísame.",
-  "url": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.7/nyrix-setup-0.1.0-beta.7.exe",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkkySU94MnM0WWhLdWVVbW01dHBEOEZYVEloaUV5Y1U0dVVvOXd6ZFo5aEp3ejlHMWtJRXcyYy9uVjlseGRQeEJVQXd1MmtjUXNFMmQxL3hjZWxtTFJIQkl6amcwbGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA1ODY0CWZpbGU6bnlyaXgtc2V0dXAtMC4xLjAtYmV0YS43LmV4ZQpoYjJEMGFTS3MrN2FVQ1FlZEdPbG91b2xVdi95SEM4c0t6aCs3dHlTSExvb3pKb0JlMFpmQzNpUXduY1BwWGtrajBxRFFrSG1QbjRFdDlLVktkZUdCZz09Cg==",
-  "size": 14694912,
+  "version": "0.1.0-beta.8",
+  "pub_date": "2026-12-30T21:05:10.483Z",
+  "notes": "Pon Nyrix a tu gusto.\n\n- [Nuevo] Cuatro temas: Acero, Violeta, Carmesí y Bosque. Se prueban al pasar el ratón, en Ajustes › Apariencia.\n- [Nuevo] Elige la letra de los títulos: clásica, ancha o limpia.\n- [Nuevo] Abre Nyrix con Windows, con ventana o sin ella, y elige si al cerrarlo sigue en la bandeja o sale del todo.\n- [Nuevo] Un atajo para llamar a Nyrix desde cualquier sitio.\n- [Mejor] Ajustes tiene un índice para ir directo a cada sección.\n- [Arreglo] Si al instalar marcaste «Iniciar con Windows», Nyrix ya se queda en la bandeja en vez de abrir la ventana.\n- [Arreglo] En los discos sin imagen, los nombres largos ya no tapan el centro.\n\nEs una beta: puede tener fallos. Si algo no va bien, avísame.",
+  "url": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.8/nyrix-setup-0.1.0-beta.8.exe",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkkySU94MnM0WXNtU1VMd2ZOQXFydDF1eTZjRm44VkVyZ2tyQ2dUTW1KQVZWMEExN21adTR5aFQ5TzVqQXBGTyswS2JKTlNUUlArVURURmI5QTFNdDVROXRERDBvVmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjY0NzEwCWZpbGU6bnlyaXgtc2V0dXAtMC4xLjAtYmV0YS44LmV4ZQpvVWhNWXNxUXdJcW5BbUFydms5bCtrUGxwR2YxQnE4d2NUNkZhaTNKQWRXNHQ4cnZUTCt2a0ppWUVHdS85YlMybnE4T01WQlNzM2JNbzRtZHhxK2VEdz09Cg==",
+  "size": 14601728,
   "highlights": [
     {
       "tag": "Nuevo",
-      "icon": "fa-gamepad",
-      "title": "Tus emuladores, en el estante",
-      "text": "Arrastra PCSX2, RPCS3 o Eden y Nyrix lee la lista que ya tienen: cada juego con su caja y sus horas. Al darle a Jugar se abre directo, a pantalla completa. Si moviste la carpeta de tus juegos, también la encuentra.",
-      "media": "https://raw.githubusercontent.com/Im-ZGhosty/nyrix/main/updates/media/0.1.0-beta.7/emuladores.webm"
+      "icon": "fa-palette",
+      "title": "Cuatro temas y tres letras",
+      "text": "Acero, Violeta, Carmesí y Bosque cambian toda la app, también las cajas y el overlay. Y los títulos de tus juegos pueden ir en letra clásica, ancha o limpia.",
+      "media": "https://raw.githubusercontent.com/Im-ZGhosty/nyrix/main/updates/media/0.1.0-beta.8/temas.webm"
     },
     {
       "tag": "Nuevo",
-      "icon": "fa-layer-group",
-      "title": "Una sección para tus consolas",
-      "text": "Todas juntas o filtradas por consola, con su nombre en el lomo y en la portada. En Ajustes › Emuladores eliges qué emuladores usar y cómo se abren.",
-      "media": "https://raw.githubusercontent.com/Im-ZGhosty/nyrix/main/updates/media/0.1.0-beta.7/consolas.webm"
+      "icon": "fa-sliders",
+      "title": "Nyrix a tu manera",
+      "text": "Que se abra con Windows, que se quede en la bandeja al cerrarlo o que salga del todo, y un atajo para llamarlo desde cualquier sitio. Todo en Ajustes, que ahora tiene índice.",
+      "media": "https://raw.githubusercontent.com/Im-ZGhosty/nyrix/main/updates/media/0.1.0-beta.8/ajustes.webm"
     }
   ]
 }
