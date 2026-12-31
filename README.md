@@ -33,7 +33,7 @@ Nació de una idea simple: **tu biblioteca merece verse como una colección**, n
 
 - **Toda tu biblioteca junta:** Steam, Epic, GOG, Xbox / Game Pass, Riot y cualquier `.exe` que arrastres a la ventana.
 - **También lo que no tienes instalado:** tus juegos comprados aparecen con su plástico de caja nueva, y «Instalar» abre el instalador de su tienda. Cuando termina, la caja se desprecinta sola.
-- **Tus consolas en el mismo estante:** arrastra tu emulador (PCSX2, RPCS3 o Eden) y Nyrix trae sus juegos, cada uno con su caja y sus horas. Al darle a Jugar se abre directo en el juego.
+- **Tus consolas en el mismo estante:** arrastra tu emulador y Nyrix trae sus juegos, cada uno con su caja. Reconoce 30, de Snes9x, Project64 y mGBA a Dolphin, PCSX2, RPCS3, Xenia o RetroArch. Al darle a Jugar se abre directo en el juego.
 - **La caja que se abre:** sinopsis, desarrollador, géneros, tráiler, la música del juego y tu nota de dónde lo dejaste.
 - **Tu tiempo de juego de verdad:** Nyrix cuenta cada partida, guarda el historial y trae las horas que ya tenías en Steam y Epic.
 - **Estadísticas:** cuánto jugaste esta semana, este mes o este año, tu racha de días seguidos y lo que más juegas.
@@ -124,10 +124,10 @@ Cada actualización va firmada, y Nyrix comprueba la firma antes de instalarla.
 - [x] Estado de Discord con tus plantillas
 - [x] Overlay sobre el juego con tu tiempo y tus notas
 - [x] Gestor de mods
-- [x] Emuladores: PCSX2, RPCS3 y Eden
+- [x] Emuladores: 30, de la NES a la Xbox 360
 - [x] Cuatro temas, letra de los títulos e inicio con Windows
 - [x] Ajustes de cada juego: idioma, ratón y FPS en Batman: Arkham City, y copia de los de cualquier otro
-- [ ] Más emuladores: Dolphin, DuckStation, PPSSPP, Cemu, RetroArch
+- [ ] Añadir a mano cualquier otro emulador
 - [ ] Mods desde Nexus Mods
 - [ ] Más tiendas: EA App, Ubisoft Connect, Battle.net, Amazon
 - [ ] Versión 1.0
