@@ -1,24 +1,24 @@
 {
-  "version": "0.1.0-beta.9",
-  "pub_date": "2026-12-30T22:22:38.795Z",
-  "notes": "Tus ajustes de cada juego, guardados.\n\n- [Nuevo] Ajustes del juego, en el editor de cada uno. En Batman: Arkham City y otros Batman con el mismo lanzador cambias idioma, sensibilidad, suavizado del ratón y límite de FPS sin tocar archivos.\n- [Nuevo] En cualquier otro juego puedes guardar una copia de sus archivos de ajustes y recuperarla con un clic.\n- [Nuevo] Si algo cambia tus ajustes, Nyrix te enseña qué ha cambiado al cerrar el juego y te pregunta. También puede recuperarlos siempre solo.\n- [Nuevo] En los juegos de Steam ves el idioma que tienen puesto y llegas a cambiarlo con un botón.\n- [Mejor] Nyrix te avisa si un juego se está abriendo con un lanzador que borra tus ajustes.\n\nEs una beta: puede tener fallos. Si algo no va bien, avísame.",
-  "url": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.9/nyrix-setup-0.1.0-beta.9.exe",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkkySU94MnM0WXMwd3A4dzJXbU41RW1uN3BNVWh2QVJET3B6NVBRVkxyeWF6NXl5bG5PWFd4eGkzS2N1ejYvU0NJeGpZMUR0RHVLcnVGb1lkaHErNjBSUk5VM1NKWndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjY5MzU4CWZpbGU6bnlyaXgtc2V0dXAtMC4xLjAtYmV0YS45LmV4ZQpNUW52T0Q3eUlRMkdFeU5DcENjSzF4VTdyaEU3WitMNUVTdWJFeVJwa0dqS1FOWEN5bmM3R2NQc3dvaXRJbkhSNG5KSkRVVGsrVnJhM0gzVWkxY2tCQT09Cg==",
-  "size": 14619136,
+  "version": "0.1.0-beta.10",
+  "pub_date": "2026-12-31T19:39:14.135Z",
+  "notes": "Casi todas tus consolas, en el estante.\n\n- [Nuevo] 27 emuladores más. Super Nintendo con Snes9x y bsnes, Nintendo 64 con Project64, RMG y gopher64, GameCube y Wii con Dolphin, PlayStation con DuckStation, PSP con PPSSPP, Wii U con Cemu, y también RetroArch, mGBA, melonDS, Azahar, xemu, Xenia y más.\n- [Nuevo] Los emuladores con varias consolas reparten sus juegos: cada caja lleva el nombre de la suya.\n- [Nuevo] Al traer los juegos puedes añadir otra carpeta donde buscar.\n- [Arreglo] El idioma de Steam solo sale en los juegos donde se puede cambiar.\n\nLos emuladores nuevos están recién llegados: si alguno no encuentra tus juegos o no los abre, avísame.",
+  "url": "https://github.com/Im-ZGhosty/nyrix/releases/download/v0.1.0-beta.10/nyrix-setup-0.1.0-beta.10.exe",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUYkkySU94MnM0WWtDUlRlZDIydVRVcDRsVE0rZlFBcVd1ZzEvdldwbFVMMWNHdXVLUDdyQ1dWcVBGdVlKWUpPd3FCSFZqcG9zbDBBcjBrTEZjSktNb1JYTzhkSXA2UUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzQ1OTU0CWZpbGU6bnlyaXgtc2V0dXAtMC4xLjAtYmV0YS4xMC5leGUKWkZXT2pUYmRPWFJsU1pLUGN5eWRuTzl5YVg4QjVoQTI4Y29Nci9WUENQSEdsZTdnQURPSWIrbUFINTY3MEtrOTUzY1MrZ0ZTR1hmRGhvMC9JdGZ6RFE9PQo=",
+  "size": 15197696,
   "highlights": [
     {
       "tag": "Nuevo",
-      "icon": "fa-sliders",
-      "title": "Ajustes del juego",
-      "text": "Idioma, sensibilidad, suavizado del ratón y límite de FPS, sin abrir archivos. Empieza por Batman: Arkham City y los Batman con su mismo lanzador.",
-      "media": "https://raw.githubusercontent.com/Im-ZGhosty/nyrix/main/updates/media/0.1.0-beta.9/ajustes-juego.webm"
+      "icon": "fa-gamepad",
+      "title": "27 emuladores más",
+      "text": "Snes9x, Project64, Dolphin, DuckStation, PPSSPP, Cemu, RetroArch, mGBA, Xenia y muchos más. Arrastra el tuyo a Nyrix o búscalo en Ajustes › Emuladores. Si no guarda una lista de juegos, elige la carpeta donde los tienes.",
+      "media": "https://raw.githubusercontent.com/Im-ZGhosty/nyrix/main/updates/media/0.1.0-beta.10/emuladores-mas.webm"
     },
     {
       "tag": "Nuevo",
-      "icon": "fa-shield-halved",
-      "title": "Que nadie te los cambie",
-      "text": "Nyrix guarda una copia de los ajustes de cualquier juego. Si al cerrarlo han cambiado, te enseña qué es distinto y los recuperas con un clic.",
-      "media": "https://raw.githubusercontent.com/Im-ZGhosty/nyrix/main/updates/media/0.1.0-beta.9/ajustes-aviso.webm"
+      "icon": "fa-layer-group",
+      "title": "Cada juego, en su consola",
+      "text": "De la NES a la Xbox 360: cada caja lleva el nombre de su consola, y en «Consolas» las filtras de una en una. Si un emulador sirve para varias, Nyrix las separa.",
+      "media": "https://raw.githubusercontent.com/Im-ZGhosty/nyrix/main/updates/media/0.1.0-beta.10/consolas-mas.webm"
     }
   ]
 }
